@@ -1,0 +1,8 @@
+{
+  "receiver_enabled": true,
+  "hide_on_startup": false,
+  "last_closed_to_tray": false,
+  "port": 42555,
+  "qr_visible": true,
+  "window_geometry": "340x515+2689+886"
+}
